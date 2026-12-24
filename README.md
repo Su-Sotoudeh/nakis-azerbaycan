@@ -1,21 +1,19 @@
-# Naghsh Azerbaijan — boutique storefront prototype
+# نقش آذربایجان | Naghsh Azerbaijan
 
-A responsive, static four-language fashion/embroidery storefront for GitHub Pages.
+A responsive four-language embroidery portfolio and storefront.
 
-### Features
-- English, Persian, Iranian Azerbaijani (Latin script), Turkish
-- RTL layout in Persian
-- Editorial homepage and brand-story sections
-- Sample catalogue with category filters, sorting, search and quick-view product modal
-- Interactive cart saved in browser localStorage
-- Responsive mobile and desktop layout
+## Pages
+- Home, collection, custom order, about, and contact.
+- Languages: Persian, Azerbaijani, Turkish, and English.
+- Product images are loaded from the repository's `images/` directory.
 
-### Publish
-Replace the existing repository files with the contents of this ZIP (keep `index.html` in the repository root). GitHub Pages will republish after you commit changes to the configured branch.
+## Shopping bag
+- Persistent browser-side cart using localStorage.
+- Add/remove products, quantity controls, item count, drawer, and checkout details form.
+- Prices remain unset until confirmed by the workshop.
 
-### Important before commercial launch
-- Product photos are temporary visual references loaded from third-party retail/editorial image URLs. They are not represented as your own work and may be subject to copyright or hotlink restrictions. Replace them with your own photographs or properly licensed images before public commercial use.
-- Product names, categories and prices are sample placeholders, not actual offers.
-- The cart is a front-end demonstration only. It does not collect orders or process payments. Connect a backend/shop platform and payment provider before accepting orders.
-- Replace `hello@naghshazerbaijan.com` with your actual email in `index.html` and mailto links in `app.js`.
-- Confirm Azerbaijani translations with a native speaker before launch.
+## Important payment limitation
+This GitHub Pages release is a static website. Checkout saves a draft only in the visitor's browser; it does not transmit an order to the workshop, create a server-side order, or accept payment. Real order processing and online payments require a secure backend/database and payment-provider integration. Do not treat browser drafts as received orders.
+
+## Contact
+Update the `CONTACT` object in `data.js` if public contact details change. Confirm the workshop address is intended for public display before publishing.
