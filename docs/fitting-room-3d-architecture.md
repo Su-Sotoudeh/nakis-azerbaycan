@@ -50,3 +50,23 @@ A static GLB can provide a useful first 3D viewer, but it cannot honestly delive
 
 ## Current status
 Architecture branch created. The current repository contains the 2D SVG-based fitting-room module and no validated photorealistic, morph-enabled human/T-shirt asset pair yet. The next implementation step is asset validation before replacing the current production fitting room.
+
+
+## Implementation update — WebGL prototype
+- Added `tryon-webgl.js`, loaded as an ES module from `tryon.html`, using Three.js 0.180.0.
+- Added a real WebGL scene with lighting, perspective camera, pointer orbit, zoom, front/side/back views, and responsive resizing.
+- Added parametric 3D body geometry that rebuilds when height, shoulder width, chest, waist, or hip measurements change.
+- Added a separate 3D T-shirt shell with live colour, fit, width, length, and sleeve controls; added embroidery texture placement and custom image upload.
+- Custom order submission calls the existing `window.NaghshCart.addCustom(...)` API. The existing cart implementation was not replaced.
+- Added a guard in `app.js` so a language change does not overwrite the active WebGL room with the retired 2D preview.
+- The current body/garment are parametric prototype meshes, not a photorealistic scan, production clothing pattern, rigged GLB, or cloth-physics simulation. This is intentionally labelled as an approximate preview.
+
+## Asset research
+A promising next production asset pipeline is Ara 3D Gen (`gustavtk/3d-gen-TU`). Its repository describes a MakeHuman-based human system with 900+ morph targets, rigging, animations, garment proxies, GLB export, and CC0 character data; its source code is MIT-licensed. The README says asset setup downloads about 420 MB and builds about 85 MB of public assets, so it should be integrated as a deliberate asset/build pipeline rather than copied casually into this static store. Before shipping generated characters, retain the upstream MIT notice and verify the exact asset bundle and garment rights. See https://github.com/gustavtk/3d-gen-TU and https://github.com/gustavtk/3d-gen-TU/blob/main/LICENSE.
+
+## Remaining before production release
+1. Replace the interim parametric human with a validated Ara/MakeHuman-derived GLB or an equivalent approved realistic model, and confirm body morphs work in the browser.
+2. Fit and validate a separate T-shirt garment against the body morphs; current shell deformation is a visual approximation, not a sewing pattern.
+3. Add calibrated embroidery surface attachment/UV mapping, more robust pose handling, and mobile performance checks.
+4. Run browser QA on GitHub Pages, including WebGL support/fallback, language switching, mobile touch controls, and cart regression.
+5. Only then merge this branch into `main`.
