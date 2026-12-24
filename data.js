@@ -10,5 +10,5 @@ const PRODUCTS=[
 {img:"butterfly",cat:"women",real:false,price:1500000,name:["پروانه‌ها","Kəpənəklər","Kelebekler","Butterflies"]},
 {img:"bear",cat:"kids",real:false,price:null,name:["خرس و برگ پاییزی","Ayı və payız yarpağı","Ayı ve sonbahar yaprağı","Bear and autumn leaf"]},
 {img:"tree-design",cat:"motif",real:false,price:null,name:["طراحی دیجیتال درخت","Ağacın rəqəmsal dizaynı","Ağacın dijital tasarımı","Digital tree design"]},
-{img:"file_00000000bec0820d8e73f3fc425f581c",ext:"png",cat:"women",real:false,price:1500000,name:["تی‌شرت زنانه طرح اسب و گل","Qadın köynəyi — at və gül naxışı","Kadın tişörtü — at ve çiçek deseni","Women’s T-shirt — Horse and Flower"]}
+{img:"womens-horse-floral-tshirt",ext:"webp",cat:"women",real:false,price:1500000,name:["تی‌شرت زنانه طرح اسب و گل","Qadın köynəyi — at və gül naxışı","Kadın tişörtü — at ve çiçek deseni","Women’s T-shirt — Horse and Flower"]}
 ];
